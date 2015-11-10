@@ -48,3 +48,5 @@ Hola Mundo
 </body>
 </html>
 ```
+
+micss.css hace referencia a un archivo .css en el que tendremos todo el estilo de la página web.
