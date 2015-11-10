@@ -26,7 +26,7 @@ _Se usa en raras ocasiones, cuando nuestra web consta de una sola página._
 <title>Page Title</title>
 <style>body {color: red;}</style>
 </head>
-<body style="color:#FF0000">
+<body>
 Hola Mundo
 </body>
 </html>
