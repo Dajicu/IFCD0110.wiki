@@ -11,5 +11,8 @@ h1{color:blue;}
 
 #identidad{color:red;}
 
-.clase{background:yellow;}
+.clase{background:yellow;
+       color:blue;
+       font-size:15px;
+      }
 ```
