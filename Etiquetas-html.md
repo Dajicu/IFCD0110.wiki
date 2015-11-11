@@ -27,6 +27,29 @@
 <ins></ins>----------------- Texto insertado
 <kbd></kbd>----------------- Texto que tiene que introducir el usuario
 <label for=""></label>------ Texto del rótulo de un campo o formulario
+<li></li>------------------- Objeto de lista
+<menu></menu>--------------- Lista tipo menú
+<ol></ol>------------------- Lista ordenada
+<p></p>--------------------- Párrafo
+<pre></pre>----------------- Texto preformateado
+<q></q>--------------------- Cita corta en línea
+<samp></samp>--------------- Ejemplo de salida de programas, scripts, etc
+<script></script>----------- Sentecias de script
+<span></span>--------------- Contenedor genérico de idioma, estilo, etc
+<strike></strike>----------- Texto tachado
+<strong></strong>----------- Texto en negrita (énfasis fuerte)
+<style></style>------------- Información de estilo
+<sub></sub>----------------- Subíndice
+<sup></sup>----------------- Superíndice
+<table></table>------------- Tabla
+<td></td>------------------- Datos de una celda de una tabla
+<textarea></textarea>------- Campo de texto multilínea
+<th></th>------------------- Celda de encabezado de una tabla
+<title></title>------------- Título del documento
+<tr></tr>------------------- Fila de una tabla
+<u></u>--------------------- Estilo de texto subrayado
+<ul></ul>------------------- Lista desordenada
+<var></var>----------------- Variable o argumento de un programa
 
 
 ```
